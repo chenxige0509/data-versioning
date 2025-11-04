@@ -1,0 +1,6 @@
+[core]
+    remote = cheese_dataset
+['remote "xuanzai_dataset"']
+    url = gs://xuanzai_bucket/dvc_store
+['remote "cheese_dataset"']
+    url = gs://xuanzai_bucket/dvc_store
